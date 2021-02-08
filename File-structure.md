@@ -117,7 +117,7 @@ export default function EditPage() {
 - css, test file등 namespace 외부에 공개할 필요가 없는 것들은 제외
 - export는 named export만을 사용
 
-```
+```ts
 // features/button/index.ts
 export { default as Button } from './Button';
 export { default as PrimaryButton } from './PrimaryButton';
@@ -136,7 +136,7 @@ import { Button, ButtonType, PrimaryButton } from '~/features/button';
 - 컴포넌트는 함수형(function keyword)으로 작성
 - 컴포넌트 prop type은 XxxProps으로 명명
 
-```
+```ts
 type SomeComponentProps = PropsWithChildren<{
   someProp: string;
 }>;
@@ -144,7 +144,6 @@ type SomeComponentProps = PropsWithChildren<{
 export default function SomeComponent({ someProp, children }: SomeComponentProps) {
   return <></>;
 }
-
 ```
 
 ### features/\<namespace\>/Xxx.module.css
